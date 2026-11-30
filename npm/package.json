@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/markdowntoimage",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "description": "Markdown to Image converts markdown text into visual image representations, rendering content as PNG, JPEG, or WebP images.",
   "main": "index.js",
   "types": "index.d.ts",
@@ -41,7 +41,7 @@
     "dotenv": "^16.4.7"
   },
   "dependencies": {
-    "axios": "1.13.2",
+    "axios": "^1.21.1",
     "form-data": "^4.0.1"
   }
 }

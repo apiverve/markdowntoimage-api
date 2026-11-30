@@ -25,18 +25,14 @@ declare module '@apiverve/markdowntoimage' {
 
 
   interface MarkdowntoImageData {
-      imageName:      null | string;
+      width:          number | null;
+      height:         number | null;
       format:         null | string;
-      downloadURL:    null | string;
+      imageName:      null | string;
       expires:        number | null;
+      downloadURL:    null | string;
       markdownLength: number | null;
       htmlLength:     number | null;
-      dimensions:     Dimensions;
-  }
-  
-  interface Dimensions {
-      width:  number | null;
-      height: number | null;
   }
 
   export default class markdowntoimageWrapper {
