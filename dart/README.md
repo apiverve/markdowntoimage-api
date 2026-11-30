@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_markdowntoimage: ^1.2.6
+  apiverve_markdowntoimage: ^1.2.7
 ```
 
 Then run:
@@ -67,16 +67,14 @@ This markdown will be rendered as a visual image with customizable dimensions.',
   "status": "ok",
   "error": null,
   "data": {
-    "imageName": "31e86a48-125a-464a-8ea5-8b342226944f.png",
-    "format": ".png",
-    "downloadURL": "https://storage.googleapis.com/apiverve/APIData/markdowntoimage/31e86a48-125a-464a-8ea5-8b342226944f.png?GoogleAccessId=635500398038-compute%40developer.gserviceaccount.com&Expires=1766010365&Signature=PXD9Zct7HearzSJvxZcNlnlnPdga8qH1Mln4I7tTDmrzSolUdwDxZx3Xdsy6LVu8B%2F1es7keTFKcnNnBm2Er9Kqbmg5j9BeTX3lQnJsIVh5gAlsEheT%2B%2FpWjWnjRWc%2FdtqurbUR%2BcSYMELqufs%2FPcrK62OAl0lmf6zARA2KtUP8qop%2FORbG81h%2BkFIoy3VaaRVXiceewF6HQzBz%2FFBhmc1oOAiEPiQZl7PQRu%2Fz4oX%2BtMbnWPUoUmIXVVfDmMw4XsyWlckQo%2BfZ34B79aOaBznpuJ0Z%2BlN1upsHPvBO33WRdQHECEUMJmGB7KgRZU%2Bjqco4LSEOO9kfkLlMxYyl3pQ%3D%3D",
-    "expires": 1766010365188,
+    "width": 1280,
+    "height": 800,
+    "format": "png",
+    "imageName": "58a62029-fae9-4fe6-ac7b-28b3e043d2e9.png",
+    "expires": 1796160531192,
+    "downloadURL": "https://storage.googleapis.com/apiverve/APIData/markdowntoimage/58a62029-fae9-4fe6-ac7b-28b3e043d2e9.png?GoogleAccessId=635500398038-compute%40developer.gserviceaccount.com&Expires=1796160531&Signature=Sdre%2BI6m5ZJUKy68HkJY51v4dns0SmOlcddwkd74AM6h8%2FpfRqUCCsYHks%2FxpJm5YAM1aCI6FGt2WeF3bPTdWkwGCyHQeadyRx1HhzU7w1gNJq8Ipe%2Fzou3VJfSBwikfsNFCivuqlFo9R42gnFbsALzWJ9fAgJtRW7O9K4E9akY%2FGqzSNGyRWILH%2FVjO2ksx4tN3nenrT%2FVvHh39VXi4zNBbuHAAb%2FERVQxrqooquBJxm9PE3thEIb4ALpunjDHFNGvyv1jc0mDD0jktF0%2FhfrmP0Dsev7Pxc4bMfCVGcNj4Ur5NDcXxgCcSnMv15RTvZkzsEYHx830nbdbgpbUkkA%3D%3D",
     "markdownLength": 282,
-    "htmlLength": 376,
-    "dimensions": {
-      "width": 1280,
-      "height": 800
-    }
+    "htmlLength": 376
   }
 }
 ```

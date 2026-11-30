@@ -56,47 +56,35 @@ class PremiumInfo {
 /// Response data for the Markdown to Image API.
 
 class MarkdowntoimageData {
-  String? imageName;
+  num? width;
+  num? height;
   String? format;
-  String? downloadURL;
+  String? imageName;
   num? expires;
+  String? downloadURL;
   num? markdownLength;
   num? htmlLength;
-  MarkdowntoimageDataDimensions? dimensions;
 
   MarkdowntoimageData({
-    this.imageName,
+    this.width,
+    this.height,
     this.format,
-    this.downloadURL,
+    this.imageName,
     this.expires,
+    this.downloadURL,
     this.markdownLength,
     this.htmlLength,
-    this.dimensions,
   });
 
   factory MarkdowntoimageData.fromJson(Map<String, dynamic> json) => MarkdowntoimageData(
-      imageName: json['imageName'],
-      format: json['format'],
-      downloadURL: json['downloadURL'],
-      expires: json['expires'],
-      markdownLength: json['markdownLength'],
-      htmlLength: json['htmlLength'],
-      dimensions: json['dimensions'] != null ? MarkdowntoimageDataDimensions.fromJson(json['dimensions']) : null,
-    );
-}
-
-class MarkdowntoimageDataDimensions {
-  num? width;
-  num? height;
-
-  MarkdowntoimageDataDimensions({
-    this.width,
-    this.height,
-  });
-
-  factory MarkdowntoimageDataDimensions.fromJson(Map<String, dynamic> json) => MarkdowntoimageDataDimensions(
       width: json['width'],
       height: json['height'],
+      format: json['format'],
+      imageName: json['imageName'],
+      expires: json['expires'],
+      downloadURL: json['downloadURL'],
+      markdownLength: json['markdownLength'],
+      htmlLength: json['htmlLength'],
     );
 }
 
