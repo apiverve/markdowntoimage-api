@@ -49,6 +49,7 @@ class Client
         'markdown' => ['type' => 'string', 'required' => true, 'maxLength' => 500000],
         'width' => ['type' => 'integer', 'required' => false, 'min' => 100, 'max' => 3840],
         'height' => ['type' => 'integer', 'required' => false, 'min' => 100, 'max' => 2160],
+        'fullPage' => ['type' => 'boolean', 'required' => false],
         'format' => ['type' => 'string', 'required' => false]
     ];
 
