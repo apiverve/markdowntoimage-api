@@ -52,6 +52,7 @@ final _formatPatterns = {
 /// * [markdown] (required) - Markdown text to convert [maxLength: 500000]
 /// * [width] - Image width in pixels [min: 100, max: 3840]
 /// * [height] - Image height in pixels [min: 100, max: 2160]
+/// * [fullPage] - Grow the image to the full height of the rendered markdown instead of cropping at the viewport height, so a long README comes back complete (default: false)
 /// * [format] - Output image format
 class MarkdowntoimageClient {
   final String apiKey;
@@ -63,6 +64,7 @@ class MarkdowntoimageClient {
     'markdown': ValidationRule(type: 'string', required: true, maxLength: 500000),
     'width': ValidationRule(type: 'integer', required: false, min: 100, max: 3840),
     'height': ValidationRule(type: 'integer', required: false, min: 100, max: 2160),
+    'fullPage': ValidationRule(type: 'boolean', required: false),
     'format': ValidationRule(type: 'string', required: false),
   };
 
