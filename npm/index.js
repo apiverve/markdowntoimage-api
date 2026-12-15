@@ -30,7 +30,7 @@ class markdowntoimageWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/markdowntoimage';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"markdown":{"type":"string","required":true,"maxLength":500000},"width":{"type":"integer","required":false,"min":100,"max":3840,"default":1280},"height":{"type":"integer","required":false,"min":100,"max":2160,"default":800},"format":{"type":"string","required":false,"default":"png"}};
+        this.validationRules = {"markdown":{"type":"string","required":true,"maxLength":500000},"width":{"type":"integer","required":false,"min":100,"max":3840,"default":1280},"height":{"type":"integer","required":false,"min":100,"max":2160,"default":800},"fullPage":{"type":"boolean","required":false,"default":false},"format":{"type":"string","required":false,"default":"png"}};
     }
 
     /**
