@@ -31,7 +31,7 @@ This markdown will be rendered as a visual image with customizable dimensions.",
       DEFAULT_TIMEOUT = 30
 
       # Validation rules for parameters
-      VALIDATION_RULES = { 'markdown' => { type: 'string', required: true, max_length: 500000 }, 'width' => { type: 'integer', required: false, min: 100, max: 3840 }, 'height' => { type: 'integer', required: false, min: 100, max: 2160 }, 'format' => { type: 'string', required: false } }
+      VALIDATION_RULES = { 'markdown' => { type: 'string', required: true, max_length: 500000 }, 'width' => { type: 'integer', required: false, min: 100, max: 3840 }, 'height' => { type: 'integer', required: false, min: 100, max: 2160 }, 'fullPage' => { type: 'boolean', required: false }, 'format' => { type: 'string', required: false } }
 
       # Format validation patterns
       FORMAT_PATTERNS = {
