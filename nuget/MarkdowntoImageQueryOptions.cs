@@ -29,6 +29,12 @@ namespace APIVerve.API.MarkdowntoImage
         public int? Height { get; set; }
 
         /// <summary>
+        /// Grow the image to the full height of the rendered markdown instead of cropping at the viewport height, so a long README comes back complete (default: false)
+        /// </summary>
+        [JsonProperty("fullPage")]
+        public bool? FullPage { get; set; }
+
+        /// <summary>
         /// Output image format
         /// </summary>
         [JsonProperty("format")]
